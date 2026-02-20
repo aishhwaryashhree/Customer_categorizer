@@ -1,0 +1,8 @@
+flask
+cassandra-driver
+scikit-learn
+joblib
+pandas
+numpy
+pytest
+gunicorn
