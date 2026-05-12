@@ -2,6 +2,7 @@ from flask import Flask, jsonify, request
 import os
 import joblib
 import pandas as pd
+import numpy as np
 
 # Import Cassandra logic
 try:
